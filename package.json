@@ -1,0 +1,18 @@
+{
+  "name": "indeed-auto-apply",
+  "version": "1.0.0",
+  "description": "Indeed job application automation tool using Playwright",
+  "main": "indeed-apply.js",
+  "scripts": {
+    "start": "node indeed-apply.js",
+    "start:headed": "node indeed-apply.js --headed",
+    "start:debug": "DEBUG=1 node indeed-apply.js --headed"
+  },
+  "keywords": ["indeed", "job-automation", "playwright"],
+  "author": "Jason Z. Huang",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  }
+}

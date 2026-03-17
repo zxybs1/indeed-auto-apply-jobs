@@ -1,0 +1,37 @@
+{
+  "firstName": "Jason",
+  "middleInitial": "Z",
+  "lastName": "Huang",
+  "fullName": "Jason Z. Huang",
+  "email": "jasonHuang@jhuangseekingjob.com",
+  "phone": "713-294-7680",
+  "location": {
+    "city": "Katy",
+    "state": "TX",
+    "zip": "77493",
+    "full": "Katy, TX 77493"
+  },
+  "yearsOfExperience": "10+",
+  "desiredSalary": "100000",
+  "desiredSalaryFormatted": "$100,000+",
+  "willingToRelocate": false,
+  "workAuthorization": "Authorized to work in the US",
+  "education": {
+    "degree": "",
+    "school": "",
+    "graduationYear": ""
+  },
+  "links": {
+    "linkedin": "",
+    "portfolio": "",
+    "github": ""
+  },
+  "searchCriteria": {
+    "keywords": "Senior IT Engineer OR Systems Engineer OR Network Engineer OR IT Manager",
+    "location": "Houston, TX",
+    "radius": 25,
+    "salaryMin": 100000,
+    "jobType": "fulltime",
+    "maxResults": 5
+  }
+}
